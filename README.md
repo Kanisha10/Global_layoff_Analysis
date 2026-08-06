@@ -13,45 +13,45 @@ Generate business insights and recommendations from the analysis.
 
 **Dataset**
 The dataset contains information on global layoffs, including:
-Company
-Location
-Industry
-Total Employees Laid Off
-Percentage of Employees Laid Off
-Funding Stage
-Funds Raised
-Country
-Date of Layoff
+Company,
+Location,
+Industry,
+Total Employees Laid Off,
+Percentage of Employees Laid Off,
+Funding Stage,
+Funds Raised,
+Country,
+Date of Layoff.
 
 **Technologies Used**
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Jupyter Notebook
+Python,
+Pandas,
+NumPy,
+Matplotlib,
+Seaborn,
+Jupyter Notebook.
 
 **Project Workflow**
-Data Collection
-Data Cleaning
-Missing Value Treatment
-Duplicate Removal
-Data Type Conversion
-Feature Engineering
-Exploratory Data Analysis (EDA)
-Statistical Analysis
-Business Insights
-Recommendations
+Data Collection->
+Data Cleaning->
+Missing Value Treatment->
+Duplicate Removal->
+Data Type Conversion->
+Feature Engineering->
+Exploratory Data Analysis (EDA)->
+Statistical Analysis->
+Business Insights->
+Recommendations.
 
 **Exploratory Data Analysis**
 The notebook includes:
-->Data Overview
-->Missing Value Analysis
-->Duplicate Detection
-->Feature Engineering
-->Univariate Analysis
-->Bivariate Analysis
-->Multivariate Analysis
-->Time-Series Analysis
-->Correlation Analysis
-->Outlier Detection
+Data Overview,
+Missing Value Analysis,
+Duplicate Detection,
+Feature Engineering,
+Univariate Analysis,
+Bivariate Analysis,
+Multivariate Analysis,
+Time-Series Analysis,
+Correlation Analysis,
+Outlier Detection.
